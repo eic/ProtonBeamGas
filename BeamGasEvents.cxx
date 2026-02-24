@@ -67,10 +67,10 @@ int main(int argc, char* argv[])
 
 	TH1D *vtxX = new TH1D("vtxX","Vertex x;[mm]",500,-180.0,180.0);
 	TH1D *vtxY = new TH1D("vtxY","Vertex y;[mm]",500,-0.1,0.1);
-	TH1D *vtxZ = new TH1D("vtxZ","Vertex z;[mm]",500,-5500.0,6000.0);
+	TH1D *vtxZ = new TH1D("vtxZ","Vertex z;[mm]",1000,-6000.0,20000.0);
 
 	TH2D *vtxYvsX = new TH2D("vtxYvsX","Vertex Y vs X;X [mm];Y [mm]",500,-180.0,180.0,500,-0.5,0.5);
-	TH2D *vtxXvsZ = new TH2D("vtxXvsZ","Vertex X vs Z;Z [mm];X [mm]",500,-5500.0,550.0,5000,-180.0,180.0);
+	TH2D *vtxXvsZ = new TH2D("vtxXvsZ","Vertex X vs Z;Z [mm];X [mm]",1000,-6000.0,20000.0,5000,-1280.0,1280.0);
 	TH2D *vtxYvsZ = new TH2D("vtxYvsZ","Vertex Y vs Z;Z [mm];Y [mm]",500,-5500.0,500.0,5000,-5.0,5.0);
 
 	// Particle Quantities
